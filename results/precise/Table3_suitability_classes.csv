@@ -1,0 +1,5 @@
+class,area_km2,pct_terrestrial
+"High (SI>=0.7)",994.3762,19.92106071
+"Moderate (0.4-0.7)",889.6359,17.8227222
+"Low (<0.4)",2005.2542,40.17271396
+"Excluded by veto (2-ft case)",1102.3163,22.08350314

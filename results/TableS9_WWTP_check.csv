@@ -1,0 +1,4 @@
+facility,nlcd,base_score,veto,final_SI,dist_to_demand_m,percentile_among_developed_cells,baseline_depth_m
+"North District WWTP",22,0.899387,1,0.899387,10,86.5322,0
+"Central District WWTP",23,0.746202,1,0.746202,0,24.5857,0
+"South District WWTP",23,0.744333,1,0.744333,0,20.2276,0

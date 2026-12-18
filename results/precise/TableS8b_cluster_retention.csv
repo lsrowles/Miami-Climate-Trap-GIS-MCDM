@@ -1,0 +1,4 @@
+case,pct_baseline_cluster_area_retained,n_baseline_clusters_ge90pct_retained,n_clusters_recomputed,area_recomputed_km2
+"1-ft case",100,398,389,990.4909
+"2-ft case (baseline)",100,398,398,987.1838
+"3-ft case",98.47746691,306,505,969.052

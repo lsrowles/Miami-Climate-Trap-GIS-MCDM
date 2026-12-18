@@ -1,0 +1,3 @@
+design,area_p5_km2,area_median_km2,area_p95_km2,area_selected_ge90pct_km2,pct_of_baseline_clusters_ge90pct
+"Dirichlet around baseline (kappa = 30)",571.6455,994.09225,1099.9345,569.8153,57.37719764
+"Uniform over weight simplex",571.6319,1184.31025,3859.7626,566.1613,57.01787246
